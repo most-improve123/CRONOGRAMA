@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cronograma de Trabajo - Práctica Profesional</title>
+  <style>
+    body {
+      font-family: Calibri, Arial, sans-serif;
+      background-color: #f4f7fb;
+      color: #333;
+      margin: 40px;
+    }
+    h1 {
+      text-align: center;
+      color: #003366;
+      margin-bottom: 30px;
+    }
+    .timeline {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    .timeline th, .timeline td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid #ccc;
+    }
+    .timeline th {
+      background-color: #003366;
+      color: #fff;
+      text-align: center;
+    }
+    .bar-container {
+      background-color: #e0e7ef;
+      border-radius: 10px;
+      position: relative;
+      height: 25px;
+    }
+    .bar {
+      height: 25px;
+      border-radius: 10px;
+      text-align: right;
+      padding-right: 10px;
+      color: white;
+      line-height: 25px;
+      font-size: 13px;
+    }
+    /* Colores de las barras */
+    .b1 { background-color: #0078d7; width: 20%; }
+    .b2 { background-color: #00a86b; width: 40%; }
+    .b3 { background-color: #ffbc00; width: 60%; }
+    .b4 { background-color: #ff6600; width: 80%; }
+    .b5 { background-color: #d62828; width: 100%; }
+  </style>
+</head>
+<body>
+
+  <h1>Cronograma de Trabajo - Práctica Profesional</h1>
+
+  <table class="timeline">
+    <thead>
+      <tr>
+        <th>Período</th>
+        <th>Actividad</th>
+        <th>Progreso</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>01/10/2025 - 10/10/2025</td>
+        <td>Planificación de la gamificación de herramientas para la página web oficial de WeSpark.</td>
+        <td><div class="bar-container"><div class="bar b1">20%</div></div></td>
+      </tr>
+      <tr>
+        <td>10/10/2025 - 17/10/2025</td>
+        <td>Publicación de herramientas gamificadas y avance del desarrollo del chat empresarial.</td>
+        <td><div class="bar-container"><div class="bar b2">40%</div></div></td>
+      </tr>
+      <tr>
+        <td>17/10/2025 - 24/10/2025</td>
+        <td>Aprendizaje de herramientas de automatización con AI y diseño del chat.</td>
+        <td><div class="bar-container"><div class="bar b3">60%</div></div></td>
+      </tr>
+      <tr>
+        <td>24/10/2025 - 31/10/2025</td>
+        <td>Optimización del chat e integración de workflows automáticos.</td>
+        <td><div class="bar-container"><div class="bar b4">80%</div></div></td>
+      </tr>
+      <tr>
+        <td>31/10/2025 - 07/11/2025</td>
+        <td>Finalización del chat y planificación de la nueva plataforma empresarial.</td>
+        <td><div class="bar-container"><div class="bar b5">100%</div></div></td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
